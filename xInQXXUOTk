@@ -1,0 +1,12 @@
+```python
+import random
+
+def generate_random_numbers(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+random_list = generate_random_numbers(10)
+print(random_list)
+
+total = sum(random_list)
+print(total)
+```
